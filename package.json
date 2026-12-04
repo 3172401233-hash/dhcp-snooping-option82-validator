@@ -1,0 +1,13 @@
+{
+  "name": "dhcp-snooping-option82-validator",
+  "version": "1.0.0",
+  "description": "DHCP snooping 状态机：Option 82 校验、信任端口、租约绑定与端口迁移（纯软件仿真，不发送真实 DHCP 报文）",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
